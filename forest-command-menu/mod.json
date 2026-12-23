@@ -1,0 +1,300 @@
+{
+  "game": "forest",
+  "name": "Antler Command Menu",
+  "summary": "Player cheats, item giver, spawning, world and building. Use it from this app, or press Insert in the game.",
+  "version": "1.0.2",
+  "gameVersion": "0.11.3",
+  "needs": "RedLoader",
+  "notes": [
+    "The cursor goes away when you close the menu.",
+    "The menu now opens with Insert. F8 also turned on one of the game's own debug screens. You can pick another key in the menu's Settings tab."
+  ],
+  "status": "ok",
+  "offReason": "",
+  "versionFrom": "AntlerCommandMenu/manifest.json",
+  "runtimeFiles": [],
+  "link": {
+    "type": "antler-tcp",
+    "file": "UserData/AntlerCommandMenu.link.json",
+    "app": "AntlerCommandMenu",
+    "items": true
+  },
+  "features": [
+    {
+      "id": "player.godmode",
+      "tab": "Player",
+      "label": "God mode",
+      "kind": "toggle",
+      "hint": "Can't die"
+    },
+    {
+      "id": "player.stamina",
+      "tab": "Player",
+      "label": "Infinite stamina",
+      "kind": "toggle"
+    },
+    {
+      "id": "player.speed",
+      "tab": "Player",
+      "label": "Fast run",
+      "kind": "toggle"
+    },
+    {
+      "id": "player.jump",
+      "tab": "Player",
+      "label": "Super jump",
+      "kind": "toggle"
+    },
+    {
+      "id": "player.invisible",
+      "tab": "Player",
+      "label": "Enemies ignore you",
+      "kind": "toggle"
+    },
+    {
+      "id": "player.freecam",
+      "tab": "Player",
+      "label": "Free camera",
+      "kind": "toggle",
+      "hint": "Fly the camera around"
+    },
+    {
+      "id": "player.fillhealth",
+      "tab": "Player",
+      "label": "Full health",
+      "kind": "action"
+    },
+    {
+      "id": "player.fillfood",
+      "tab": "Player",
+      "label": "Full food",
+      "kind": "action"
+    },
+    {
+      "id": "player.fillwater",
+      "tab": "Player",
+      "label": "Full water",
+      "kind": "action"
+    },
+    {
+      "id": "player.fillrest",
+      "tab": "Player",
+      "label": "Fully rested",
+      "kind": "action"
+    },
+    {
+      "id": "player.fillstam",
+      "tab": "Player",
+      "label": "Full stamina bar",
+      "kind": "action"
+    },
+    {
+      "id": "player.revive",
+      "tab": "Player",
+      "label": "Revive",
+      "kind": "action"
+    },
+    {
+      "id": "player.strength",
+      "tab": "Player",
+      "label": "Strength level",
+      "kind": "slider",
+      "min": 0,
+      "max": 100,
+      "value": 50,
+      "whole": true,
+      "hint": "More health and damage"
+    },
+    {
+      "id": "items.all",
+      "tab": "Items",
+      "label": "Give every item",
+      "kind": "action",
+      "hint": "Fills your inventory"
+    },
+    {
+      "id": "spawn.character",
+      "tab": "Spawn",
+      "label": "Spawn creature",
+      "kind": "choice",
+      "options": [
+        {
+          "label": "Deer",
+          "value": "deer"
+        },
+        {
+          "label": "Cannibal",
+          "value": "cannibal"
+        },
+        {
+          "label": "Shark",
+          "value": "shark"
+        },
+        {
+          "label": "Mutant boss",
+          "value": "mutantboss"
+        },
+        {
+          "label": "Kelvin (extra)",
+          "value": "robby"
+        },
+        {
+          "label": "Virginia (extra)",
+          "value": "virginia"
+        },
+        {
+          "label": "Timmy",
+          "value": "timmy"
+        }
+      ],
+      "countMax": 10,
+      "hint": "Spawns next to you"
+    },
+    {
+      "id": "spawn.animals",
+      "tab": "Spawn",
+      "label": "Animals enabled",
+      "kind": "toggle"
+    },
+    {
+      "id": "spawn.aigod",
+      "tab": "Spawn",
+      "label": "Enemies can't die",
+      "kind": "toggle"
+    },
+    {
+      "id": "spawn.aioff",
+      "tab": "Spawn",
+      "label": "Turn off all AI",
+      "kind": "toggle",
+      "hint": "Also removes Kelvin and Virginia"
+    },
+    {
+      "id": "spawn.killradius",
+      "tab": "Spawn",
+      "label": "Kill everything near",
+      "kind": "slider",
+      "min": 5,
+      "max": 200,
+      "value": 50,
+      "whole": true,
+      "hint": "Kelvin and Virginia too if in range"
+    },
+    {
+      "id": "world.time",
+      "tab": "World",
+      "label": "Time of day",
+      "kind": "slider",
+      "min": 0,
+      "max": 23,
+      "value": 12,
+      "whole": true,
+      "hint": "24-hour clock"
+    },
+    {
+      "id": "world.locktime",
+      "tab": "World",
+      "label": "Freeze time",
+      "kind": "toggle"
+    },
+    {
+      "id": "world.timespeed",
+      "tab": "World",
+      "label": "Time speed",
+      "kind": "slider",
+      "min": 1,
+      "max": 100,
+      "value": 1,
+      "whole": true
+    },
+    {
+      "id": "world.rain",
+      "tab": "World",
+      "label": "Rain (0 = sunny)",
+      "kind": "slider",
+      "min": 0,
+      "max": 5,
+      "value": 0,
+      "whole": true
+    },
+    {
+      "id": "world.season",
+      "tab": "World",
+      "label": "Season",
+      "kind": "choice",
+      "options": [
+        {
+          "label": "Spring",
+          "value": "spring"
+        },
+        {
+          "label": "Summer",
+          "value": "summer"
+        },
+        {
+          "label": "Autumn",
+          "value": "autumn"
+        },
+        {
+          "label": "Winter",
+          "value": "winter"
+        }
+      ],
+      "countMax": 1
+    },
+    {
+      "id": "world.cavelight",
+      "tab": "World",
+      "label": "Cave light",
+      "kind": "toggle",
+      "hint": "Bright light on you in caves"
+    },
+    {
+      "id": "build.buildermode",
+      "tab": "Building",
+      "label": "Builder mode",
+      "kind": "action"
+    },
+    {
+      "id": "build.logs",
+      "tab": "Building",
+      "label": "Infinite logs",
+      "kind": "toggle"
+    },
+    {
+      "id": "build.stones",
+      "tab": "Building",
+      "label": "Infinite stones",
+      "kind": "toggle"
+    },
+    {
+      "id": "build.instant",
+      "tab": "Building",
+      "label": "Finish book builds",
+      "kind": "action",
+      "hint": "Completes placed blueprints"
+    },
+    {
+      "id": "build.creativeon",
+      "tab": "Building",
+      "label": "Creative mode on",
+      "kind": "action"
+    },
+    {
+      "id": "build.creativeoff",
+      "tab": "Building",
+      "label": "Creative mode off",
+      "kind": "action"
+    },
+    {
+      "id": "build.cancelbp",
+      "tab": "Building",
+      "label": "Remove blueprints near",
+      "kind": "slider",
+      "min": 5,
+      "max": 100,
+      "value": 20,
+      "whole": true
+    }
+  ]
+}

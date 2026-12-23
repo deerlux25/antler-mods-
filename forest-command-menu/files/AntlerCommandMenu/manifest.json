@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "AntlerCommandMenu",
+  "name": "Antler Command Menu",
+  "author": "Antler Mods",
+  "version": "1.0.2",
+  "description": "Console command menu for Sons of the Forest: player cheats, item giver, spawning, world and building. Press Insert to open. Works with the Antler Mods app.",
+  "gameVersion": "0.11.3",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod"
+}
